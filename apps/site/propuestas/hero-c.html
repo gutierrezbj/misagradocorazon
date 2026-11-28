@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C · Estampa</title><link rel="stylesheet" href="base.css">
+<style>
+/* C · ESTAMPA — composición centrada bajo el corazón, como una estampa de devoción: dos voces tipográficas
+   (mayúsculas espaciadas + gran cursiva), el contador enmarcado como una cartela votiva y el botón dentro
+   de la misma cartela. Todo cuelga del eje del corazón. */
+.in{align-items:center;text-align:center}
+.barra{width:100%;text-align:left}
+.estampa{margin:auto 0 0;display:flex;flex-direction:column;align-items:center}
+.sobre{font-size:clamp(14px,1.3vw,18px);letter-spacing:.42em;text-transform:uppercase;color:#ffe2ae;margin:0 0 6px;text-shadow:0 0 14px rgba(255,190,90,.6)}
+.titulo{margin:0;font-family:var(--serif);font-weight:400;line-height:.86;letter-spacing:-.02em}
+.titulo .a{display:block;text-transform:uppercase;font-size:clamp(56px,7.6vw,136px);letter-spacing:-.03em;color:#fff4e2;text-shadow:0 0 40px rgba(255,197,107,.35)}
+.titulo .b{display:block;font-style:italic;font-size:clamp(64px,8.8vw,160px);color:#ffd894;text-shadow:0 0 34px rgba(255,170,60,.55)}
+.cartela{margin-top:30px;position:relative;display:grid;grid-template-columns:auto auto;align-items:center;gap:28px;padding:16px 16px 16px 30px;
+  border:1px solid rgba(255,214,140,.55);border-radius:2px;background:rgba(10,6,3,.55);backdrop-filter:blur(2px)}
+.cartela::before,.cartela::after{content:"✦";position:absolute;top:50%;transform:translateY(-50%);color:#ffc56b;font-size:14px;background:#07080b;padding:0 6px}
+.cartela::before{left:-14px}.cartela::after{right:-14px}
+.cuenta{text-align:left;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#f3dcb4;line-height:1.4}
+.cuenta b{display:block;font-family:var(--serif);font-weight:400;letter-spacing:0;font-size:56px;line-height:.9;color:#fff4e2}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;text-decoration:none;background:#ffc56b;color:#1a0f07;font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase;border-radius:2px}
+.lead{margin-top:22px;text-align:center;max-width:560px}
+@media(max-width:700px){.cartela{grid-template-columns:1fr;padding:18px}.cuenta{text-align:center}.btn{justify-content:center}}
+</style></head><body>
+<header class="hero"><div class="in">
+  <div class="barra"><span class="marca">Mi Sagrado Corazón</span><nav><a href="#">La vela</a><a href="#">La misa</a><a href="#">Las obras</a></nav><span class="fecha">Beta abierta · Lanzamiento el 10 de febrero</span></div>
+  <div class="estampa">
+    <h1 class="titulo"><span class="a">Enciende una luz</span><span class="b">por quien quieres.</span></h1>
+    <div class="cartela"><p class="cuenta" style="margin:0"><b>198</b>velas encendidas por ti</p><a class="btn" href="#">Regístrate gratis y ayúdanos a probar la app</a></div>
+    <p class="lead">Pide por los tuyos, reza con miles y elige cada mes a quién ayudamos. Una vela desde 0,99 USD; el 20 % va a la obra que vote la comunidad.</p>
+  </div>
+</div></header>
+</body></html>

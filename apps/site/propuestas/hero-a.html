@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A · Pan de oro</title><link rel="stylesheet" href="base.css">
+<style>
+/* A · PAN DE ORO — el titular deja de ser tinta plana: es dorado de retablo, con la última línea en cursiva
+   como se escribe una dedicatoria. Contador como cifra votiva. Botón macizo de oro. */
+.titulo{margin:auto 0 0;font-family:var(--serif);font-weight:400;line-height:.9;letter-spacing:-.035em;font-size:clamp(64px,8.4vw,150px)}
+.titulo .l{display:block;text-transform:uppercase;
+  background:linear-gradient(176deg,#fff6dc 0%,#ffe1a0 38%,#e8a84c 62%,#fff0c4 78%,#c98a2e 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 28px rgba(255,180,80,.28)) drop-shadow(0 2px 0 rgba(60,25,0,.55))}
+.titulo .dedic{display:block;font-style:italic;text-transform:none;letter-spacing:-.02em;font-size:1.12em;line-height:1;margin-top:.04em;
+  color:#fff4e2;text-shadow:0 0 30px rgba(255,197,107,.55),0 0 2px rgba(255,220,160,.9)}
+.pie{margin-top:44px;display:grid;grid-template-columns:auto 1fr auto;gap:56px;align-items:end;padding-top:24px;border-top:1px solid rgba(255,214,140,.28)}
+.cuenta{display:flex;align-items:flex-end;gap:16px}
+.cuenta b{font-family:var(--serif);font-weight:400;font-size:112px;line-height:.78;
+  background:linear-gradient(180deg,#fff3d2,#f0b85c 70%,#a8641f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cuenta span{font-size:14px;letter-spacing:.12em;text-transform:uppercase;line-height:1.6;color:#f6dcb0}
+.cuenta i{display:block;font-family:var(--serif);font-size:20px;letter-spacing:0;text-transform:none;color:var(--light)}
+.cta{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.oro{display:inline-flex;align-items:center;gap:14px;min-height:60px;padding:0 30px 0 22px;border-radius:999px;text-decoration:none;
+  font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#2a1405;
+  background:linear-gradient(180deg,#ffe6a8,#f2b955 55%,#d8902f);
+  box-shadow:0 0 0 1px rgba(255,236,190,.7) inset,0 10px 40px rgba(255,170,60,.35)}
+.oro svg{width:18px;height:22px}
+.cta small{font-size:14px;color:#efe5d6}
+@media(max-width:700px){.pie{grid-template-columns:1fr;gap:24px}.cta{align-items:stretch}.oro{justify-content:center}.cuenta b{font-size:84px}}
+</style></head><body>
+<header class="hero"><div class="in">
+  <div class="barra"><span class="marca">Mi Sagrado Corazón</span><nav><a href="#">La vela</a><a href="#">La misa</a><a href="#">Las obras</a></nav><span class="fecha">Beta abierta · Lanzamiento el 10 de febrero</span></div>
+  <h1 class="titulo"><span class="l">Enciende</span><span class="l">una luz por</span><span class="dedic">quien quieres.</span></h1>
+  <div class="pie">
+    <div class="cuenta"><b>198</b><span>velas encendidas<br>esta noche<i>por ti · pasa la mano</i></span></div>
+    <p class="lead">Pide por los tuyos, reza con miles y elige cada mes a quién ayudamos. Una vela desde 0,99 USD; el 20 % va a la obra que vote la comunidad.</p>
+    <div class="cta"><a class="oro" href="#"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M9 1c3 4 6 7 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 0 3 1 4 2 4 0-3 0-5 1-8z" fill="#7a2a08"/></svg>Regístrate gratis</a><small>y ayúdanos a probar la app · En español y en inglés</small></div>
+  </div>
+</div></header>
+</body></html>

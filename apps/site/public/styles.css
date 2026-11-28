@@ -801,9 +801,6 @@ input {
     display: none;
   }
 }
-.swipe-hint {
-  display: none;
-}
 
 /* V · Rezamos contigo */
 .sec--5 .body {
@@ -1328,34 +1325,33 @@ body.legal {
   .cierre__heart {
     max-width: 360px;
   }
-  /* Velas en carrusel horizontal: se deslizan con el dedo, sin mover la página. */
-  .swipe-hint {
-    display: block;
-    margin: 40px 0 0;
-    font-size: 14px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #ddd4c7;
-  }
+  /* Velas en móvil: una debajo de otra, foto a la izquierda y datos a la derecha. Sin carrusel lateral:
+     en Safari la tarjeta siguiente se montaba sobre la anterior. */
   .velas {
-    margin-top: 16px;
-    margin-right: calc(-1 * var(--pad-x));
-    padding-right: var(--pad-x);
-    display: grid;
-    grid-template-columns: none;
-    grid-auto-flow: column;
-    grid-auto-columns: 78%;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-  }
-  .velas::-webkit-scrollbar {
-    display: none;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
   .vela {
-    scroll-snap-align: start;
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    grid-template-rows: auto auto 1fr;
+    column-gap: 20px;
+    row-gap: 8px;
+    align-items: start;
+  }
+  .vela__img {
+    grid-row: 1 / span 3;
+  }
+  .vela__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding-top: 8px;
+  }
+  .vela__name {
+    font-size: 34px;
   }
   .vote {
     padding: 24px;

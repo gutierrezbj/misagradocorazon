@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B · Tu luz enciende el titular</title><link rel="stylesheet" href="base.css">
+<style>
+/* B · TU LUZ ENCIENDE EL TITULAR — el titular empieza apagado (solo el perfil, como cera fría) y se llena de luz
+   desde abajo con cada vela que enciende el visitante. El contador deja de ser un número suelto: es el
+   avance de esa luz. Al llegar, el botón se enciende y habla de lo que acabas de hacer. */
+.hero{--p:0.62}
+.titulo{margin:auto 0 0;font-family:var(--serif);font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:-.04em;
+  font-size:clamp(70px,10.5vw,190px);width:100%}
+.titulo span{display:block;
+  background:linear-gradient(0deg,#ffd27a 0%,#fff3da calc(var(--p)*100% - 6%),rgba(255,244,226,0) calc(var(--p)*100% + 6%));
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px rgba(255,244,226,.55);
+  filter:drop-shadow(0 0 22px rgba(255,190,90,calc(var(--p)*.5)))}
+.medidor{margin-top:28px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.carril{position:relative;height:2px;background:rgba(255,244,226,.18)}
+.carril::before{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--p)*100%);background:linear-gradient(90deg,#ffb347,#ffe4a8);box-shadow:0 0 14px #ffc56b}
+.carril::after{content:"";position:absolute;top:50%;left:calc(var(--p)*100%);width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff4e2;box-shadow:0 0 18px 6px rgba(255,197,107,.8)}
+.dato{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#f3dcb4;white-space:nowrap}
+.dato b{font-family:var(--serif);font-weight:400;font-size:44px;letter-spacing:0;color:#fff4e2;vertical-align:-6px;margin-right:8px}
+.pie{margin-top:28px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.btn{display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:0 10px 0 30px;border-radius:999px;text-decoration:none;
+  background:#fff4e2;color:#1a0f07;font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 0 50px rgba(255,197,107,.45)}
+.btn i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#1a0f07;color:#ffc56b;font-style:normal;font-size:20px}
+.btn em{display:block;font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:22px;font-weight:400}
+@media(max-width:700px){.pie{flex-direction:column;align-items:stretch}.medidor{grid-template-columns:1fr}.dato b{font-size:36px}}
+</style></head><body>
+<header class="hero"><div class="in">
+  <div class="barra"><span class="marca">Mi Sagrado Corazón</span><nav><a href="#">La vela</a><a href="#">La misa</a><a href="#">Las obras</a></nav><span class="fecha">Beta abierta · Lanzamiento el 10 de febrero</span></div>
+  <h1 class="titulo"><span>Enciende</span><span>una luz por</span><span>quien quieres.</span></h1>
+  <div class="medidor"><div class="carril" aria-hidden="true"></div><p class="dato"><b>198</b>velas encendidas por ti · pasa la mano</p></div>
+  <div class="pie">
+    <p class="lead">Pide por los tuyos, reza con miles y elige cada mes a quién ayudamos. Una vela desde 0,99 USD; el 20 % va a la obra que vote la comunidad.</p>
+    <a class="btn" href="#"><span>Regístrate gratis<em>y ayúdanos a probar la app</em></span><i aria-hidden="true">→</i></a>
+  </div>
+</div></header>
+</body></html>

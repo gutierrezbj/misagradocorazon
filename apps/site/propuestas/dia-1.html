@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Día 1 · Vela horaria</title><link rel="stylesheet" href="base.css">
+<style>
+/* DÍA 1 · VELA HORARIA — en lugar de una esfera de reloj, una vela de horas: así se medía el tiempo en
+   monasterios, marcando la cera. Las cuatro citas del día son marcas en el cirio; al elegir una, la vela se
+   consume hasta esa marca y la llama baja con ella. */
+body{background:#1f150d}
+.sec{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;padding:120px var(--pad);min-height:100vh}
+.label{font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
+h2{margin:0;font-family:var(--serif);font-weight:400;text-transform:uppercase;letter-spacing:-.035em;line-height:.92;font-size:clamp(52px,6vw,104px)}
+h2 em{font-style:italic;text-transform:none;color:#ffd894}
+ul{list-style:none;margin:40px 0 0;padding:0}
+li{display:flex;gap:36px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,241,224,.16)}
+li span{font-size:14px;letter-spacing:.1em;width:56px}
+li b{font-family:var(--serif);font-weight:400;font-size:32px;letter-spacing:-.02em}
+li.on b,li.on span{color:var(--light)}
+.cirio{position:relative;justify-self:center;width:260px;height:600px}
+.cirio svg{width:100%;height:100%;overflow:visible}
+@media(max-width:800px){.sec{grid-template-columns:1fr}.cirio{height:420px;width:200px}}
+</style></head><body>
+<section class="sec">
+  <div>
+    <p class="label">Tu día</p>
+    <h2>Te acompaña de la mañana <em>a&nbsp;la&nbsp;noche</em></h2>
+    <ul><li><span>07:00</span><b>Oración de la mañana</b></li><li><span>09:00</span><b>El santo del día</b></li><li><span>13:00</span><b>El evangelio</b></li><li class="on"><span>21:00</span><b>Oración de la noche</b></li></ul>
+    <p class="lead" style="margin-top:24px">Para cerrar el día en calma, también en audio y con la pantalla bloqueada.</p>
+  </div>
+  <div class="cirio" aria-hidden="true">
+    <svg viewBox="0 0 200 600">
+      <defs>
+        <linearGradient id="cera" x1="0" x2="1"><stop offset="0" stop-color="#c9b59a"/><stop offset=".35" stop-color="#fbf1df"/><stop offset=".7" stop-color="#efe0c6"/><stop offset="1" stop-color="#a8957a"/></linearGradient>
+        <radialGradient id="halo"><stop offset="0" stop-color="#ffc56b" stop-opacity=".55"/><stop offset="1" stop-color="#ffc56b" stop-opacity="0"/></radialGradient>
+        <linearGradient id="llama" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".5" stop-color="#ffd27a"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
+      </defs>
+      <!-- cera que queda (consumida hasta la marca de las 21:00) -->
+      <circle cx="100" cy="455" r="120" fill="url(#halo)"/>
+      <rect x="66" y="470" width="68" height="110" rx="3" fill="url(#cera)"/>
+      <!-- huella de la cera ya quemada -->
+      <rect x="66" y="90" width="68" height="380" rx="3" fill="none" stroke="rgba(255,241,224,.22)" stroke-dasharray="3 5"/>
+      <!-- marcas horarias -->
+      <g font-family="Cabin" font-size="13" letter-spacing="1.2" fill="rgba(255,241,224,.7)">
+        <line x1="54" x2="146" y1="130" y2="130" stroke="rgba(255,241,224,.45)"/><text x="154" y="134">07:00</text>
+        <line x1="54" x2="146" y1="215" y2="215" stroke="rgba(255,241,224,.45)"/><text x="154" y="219">09:00</text>
+        <line x1="54" x2="146" y1="320" y2="320" stroke="rgba(255,241,224,.45)"/><text x="154" y="324">13:00</text>
+        <line x1="54" x2="146" y1="470" y2="470" stroke="#ffc56b" stroke-width="1.5"/><text x="154" y="474" fill="#ffc56b">21:00</text>
+      </g>
+      <line x1="100" y1="470" x2="100" y2="456" stroke="#2a1a0e" stroke-width="2"/>
+      <path d="M100 400 C112 425 116 440 100 458 C84 440 88 425 100 400Z" fill="url(#llama)"/>
+      <rect x="40" y="578" width="120" height="10" rx="2" fill="#b98b3e"/>
+    </svg>
+  </div>
+</section>
+</body></html>

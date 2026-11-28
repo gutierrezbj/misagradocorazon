@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../public/fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../public/fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cabin";
+  src: url("../public/fonts/cabin-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Cabin";
+  src: url("../public/fonts/cabin-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+}
+:root {
+  --serif: "Instrument Serif", serif;
+  --sans: "Cabin", system-ui, sans-serif;
+  --light: #ffc56b;
+  --ivory: #fff4e2;
+  --gold-1: #fff0c8;
+  --gold-2: #f3c46a;
+  --gold-3: #b9772a;
+  --pad: clamp(20px, 4vw, 64px);
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: #07080b;
+  color: var(--ivory);
+  font-family: var(--sans);
+}
+.hero {
+  position: relative;
+  min-height: max(640px, 56.25vw);
+  overflow: hidden;
+  background: #07080b url("../public/img/corazon_velas_encendido.webp") center/cover no-repeat;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 8, 11, 0.35), rgba(7, 8, 11, 0) 30%, rgba(7, 8, 11, 0.15) 60%, rgba(7, 8, 11, 0.85));
+}
+.in {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  padding: 28px var(--pad) 36px;
+  display: flex;
+  flex-direction: column;
+}
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+.barra .marca {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.barra nav {
+  display: flex;
+  gap: 40px;
+}
+.barra nav a {
+  color: var(--ivory);
+  text-decoration: none;
+}
+.lead {
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 400px;
+  margin: 0;
+  color: #efe5d6;
+}
+@media (max-width: 700px) {
+  .barra nav,
+  .barra .fecha {
+    display: none;
+  }
+}
