@@ -3,6 +3,13 @@
 
 @font-face {
   font-family: "Instrument Serif";
+  src: url("/fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -207,18 +214,42 @@ input {
 }
 .hero__title {
   margin: 0;
-  padding-top: 56px;
-  max-width: 36vw;
+  padding-top: 40px;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(44px, 5.4vw, 92px);
-  line-height: 0.95;
-  letter-spacing: -0.04em;
+  font-size: clamp(56px, 7.4vw, 132px);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.6);
 }
+/* Portada A «Pan de oro» (28-nov-2026): dorado de retablo en el titular y la última línea en
+   cursiva, como una dedicatoria. El degradado va en cada letra porque el titular entra letra a letra. */
 .hero__line {
   display: block;
+  filter: drop-shadow(0 0 26px rgba(255, 180, 80, 0.3)) drop-shadow(0 2px 0 rgba(60, 25, 0, 0.55));
+}
+.hero__line:not(.hero__line--dedic),
+.hero__line:not(.hero__line--dedic) .hero__l {
+  background: linear-gradient(176deg, #fff6dc 0%, #ffe1a0 38%, #e8a84c 62%, #fff0c4 78%, #c98a2e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.js .hero__line:not(.hero__line--dedic) {
+  background: none;
+}
+.hero__line--dedic {
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: -0.02em;
+  font-size: 1.12em;
+  line-height: 1;
+  margin-top: 0.04em;
+  color: #fff4e2;
+  filter: none;
+  text-shadow:
+    0 0 30px rgba(255, 197, 107, 0.55),
+    0 0 2px rgba(255, 220, 160, 0.9);
 }
 .js .hero__l {
   display: inline-block;
@@ -245,15 +276,29 @@ input {
 }
 .hero__num {
   font-family: var(--serif);
-  font-size: 100px;
+  font-size: 112px;
   line-height: 0.8;
   letter-spacing: -0.04em;
+  background: linear-gradient(180deg, #fff3d2, #f0b85c 70%, #a8641f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .hero__numlabel {
-  padding-bottom: 6px;
+  padding-bottom: 4px;
   font-size: 14px;
-  line-height: 1.4;
-  color: #e2d9cc;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f6dcb0;
+}
+.hero__numlabel i {
+  display: block;
+  font-family: var(--serif);
+  font-size: 20px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--light);
 }
 .hero__lead {
   margin: 0;
@@ -268,12 +313,18 @@ input {
   align-items: flex-end;
   gap: 10px;
 }
-.hero__cta .btn {
-  min-height: 56px;
-  padding: 0 28px;
+.btn--gold {
+  gap: 14px;
+  min-height: 60px;
+  padding: 0 30px 0 22px;
   font-size: 15px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #2a1405;
+  background: linear-gradient(180deg, #ffe6a8, #f2b955 55%, #d8902f);
+  box-shadow:
+    0 0 0 1px rgba(255, 236, 190, 0.7) inset,
+    0 10px 40px rgba(255, 170, 60, 0.35);
 }
 .hero__langs {
   font-size: 14px;

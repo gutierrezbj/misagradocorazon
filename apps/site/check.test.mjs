@@ -78,11 +78,11 @@ test("aviso legal y privacidad existen, en español, con titular y contacto", ()
 });
 
 test("la llamada a la acción lleva al registro de la app y ya no hay lista de espera", () => {
-  const ctas = [...html.matchAll(/<a class="btn[^"]*" href="([^"]+)">([^<]+)<\/a>/g)];
+  const ctas = [...html.matchAll(/<a class="btn[^"]*" href="([^"]+)"\s*>([\s\S]*?)<\/a\s*>/g)];
   assert.equal(ctas.length, 3, "portada, barra y cierre");
-  for (const [, href, label] of ctas) {
+  for (const [, href, inner] of ctas) {
     assert.equal(href, "https://app.misagradocorazon.com/registro");
-    assert.match(label, /^Regístrate gratis/);
+    assert.match(inner.replace(/<svg[\s\S]*?<\/svg\s*>/g, "").trim(), /^Regístrate gratis/);
   }
   assert.doesNotMatch(html + js, /<form|data-form|lista de espera/i);
   for (const page of ["aviso-legal", "privacidad"]) {
