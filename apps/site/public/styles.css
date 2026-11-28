@@ -1261,6 +1261,11 @@ body.legal {
 }
 
 /* ---------- Anchos ---------- */
+@media (min-width: 821px) and (max-width: 1200px) {
+  .sec--1 .phones > * {
+    translate: clamp(0px, (1200px - 100vw) * 0.33, 64px) 0;
+  }
+}
 @media (max-width: 1100px) {
   .hero__nav {
     display: none;
