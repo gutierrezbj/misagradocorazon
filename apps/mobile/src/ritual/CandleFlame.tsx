@@ -9,7 +9,7 @@ type Props = {
   lit?: boolean;
   variant?: CandleVariant;
   mourning?: boolean;
-  /** Cera que queda, de 0 a 1 (US-31, la vela en pantalla). Por defecto, entera. */
+  /** Cera que queda, de 0 a 1 (US-36, la vela en pantalla). Por defecto, entera. */
   level?: number;
   /** Sin animación ("reducir movimiento"). */
   still?: boolean;

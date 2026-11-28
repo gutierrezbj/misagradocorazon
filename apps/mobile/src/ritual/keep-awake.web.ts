@@ -1,4 +1,4 @@
-// Mantiene la pantalla encendida mientras `active` (US-31). En el navegador, la API Screen Wake Lock.
+// Mantiene la pantalla encendida mientras `active` (US-36). En el navegador, la API Screen Wake Lock.
 // El navegador la suelta al cambiar de pestaña: se vuelve a pedir al volver a la página.
 import { useEffect, useState } from "react";
 

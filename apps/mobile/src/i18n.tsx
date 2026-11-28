@@ -175,7 +175,7 @@ const dict = {
   lightNow: { es: "Encender vela", en: "Light candle" },
   candleLit: { es: "Tu vela está encendida", en: "Your candle is lit" },
   candleLitSub: { es: "Tu intención se eleva ahora en el altar", en: "Your intention now rises on the altar" },
-  // La vela en pantalla (US-31). Sin causas, donativos ni el 20 % (Apple 3.2.2.iv).
+  // La vela en pantalla (US-36). Sin causas, donativos ni el 20 % (Apple 3.2.2.iv).
   vigilOpen: { es: "Dejarla en pantalla", en: "Keep it on screen" },
   vigilChooseTimer: { es: "¿Cuánto tiempo dejas la pantalla encendida?", en: "How long should the screen stay on?" },
   vigilTimer30: { es: "30 min", en: "30 min" },

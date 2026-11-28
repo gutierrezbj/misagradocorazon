@@ -156,7 +156,7 @@ Estado: **aprobado por el fundador el 23-nov-2026** ("a toda vela"). Decisiones 
 - apertura el 1-dic, con la novena;
 - beta abierta a cualquiera.
 
-**Notion:** US-27 a US-30 pasadas a SDD-05 el 27-nov-2026 (Épica 18 y Épica 2). **Pendiente:** el resto del cambio en SDD-04 (ADR-016 y beta gratis en ADR-003), SDD-07 y SDD-08. La edición desde la sesión de código quedó bloqueada por permisos el 23-nov-2026.
+**Notion:** US-27 a US-30 pasadas a SDD-05 el 27-nov-2026 (Épica 18 y Épica 2). El resto, **aplicado en Notion el 28-nov-2026**: SDD-04 (ajuste de ADR-003, modo beta gratis, y ADR-016, PWA), SDD-07 (tests y prueba manual de la beta) y SDD-08 (requisitos antes de abrir la beta y login en la web).
 
 **Por qué:** MSC pasa a ser el producto principal (Plan v4.2 de Mi Academia). Publicar en las tiendas lleva semanas: cuentas, revisión de Apple y, en Google, una prueba cerrada de 14 días con al menos 12 testers. Cobrar exige una sociedad que aún no está. La app ya funciona en navegador. Una beta web instalable (PWA) llega a los fieles en días y deja que Meta Ads lleve directo a la app, sin ficha de tienda.
 
@@ -247,12 +247,12 @@ Aprobado por el fundador el 23-nov-2026. Sustituye la restricción de SDD-02 "au
 3. Fecha de apertura: el 1-dic (empieza la novena), o antes en privado con un grupo pequeño.
 4. ¿La beta web es abierta a cualquiera desde el primer día, o con invitación?
 
-### Propuesta del 28-nov-2026: la vela en pantalla (US-31)
+### Propuesta del 28-nov-2026: la vela en pantalla (US-36)
 
-Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, sin el botón "Encender otra vela"** en la pantalla de vela consumida. Pendiente de pasar a Notion.
+Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, sin el botón "Encender otra vela"** en la pantalla de vela consumida. **Aplicada en Notion el 28-nov-2026** (SDD-05, Épica 4, y SDD-07). Se registró por error como US-31, número que ya usa «Rezamos contigo»: es **US-36**.
 
 - **Qué es:** el fiel enciende su vela y la deja a pantalla completa mientras ora, por ejemplo en la mesita de noche. La llama se mueve y la cera baja según el tiempo que le queda de verdad a la vela.
-- **SDD-05, US-31, en la Épica 3, Velas:** "Como fiel, quiero dejar mi vela encendida en la pantalla mientras rezo, para tenerla delante como en un altar". Criterios de aceptación:
+- **SDD-05, US-36, en la Épica 4, Vela virtual:** "Como fiel, quiero dejar mi vela encendida en la pantalla mientras rezo, para tenerla delante como en un altar". Criterios de aceptación:
   1. **Desde dónde se abre:**
      - en "Mis velas" del altar, al tocar una vela encendida;
      - y en la confirmación de la vela, con el botón "Dejarla en pantalla".
@@ -304,14 +304,14 @@ Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, si
   - prueba en el navegador y en el teléfono.
 - **Encaje con el plan:** cabe antes del 1-dic. Si no, entra justo después sin bloquear la beta.
 
-### Decisiones del fundador (US-31, 28-nov-2026)
+### Decisiones del fundador (US-36, 28-nov-2026)
 
 1. Aprobada con:
    - la intención oculta por defecto;
    - el temporizador de 1 h por defecto, con 30 min y 8 h como alternativas;
    - el botón "Dejarla en pantalla".
 2. Sin "Encender otra vela" en la pantalla de vela consumida.
-3. Pendiente: pasarla a Notion (SDD-05 y SDD-07) junto con lo demás.
+3. Pasada a Notion el 28-nov-2026.
 
 ---
 
