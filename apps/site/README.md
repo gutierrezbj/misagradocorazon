@@ -53,7 +53,7 @@ pnpm --filter @msc/site test
 - **Degradado de la V:** marrón cálido hasta el final y paso corto por caramelo a dorado claro.
 
 - **IV · Votación de ejemplo:** tres obras genéricas con barras que crecen al llegar, marcadas como ejemplo, junto al ciclo del mes.
-- **Velas en móvil:** carrusel horizontal que se desliza con el dedo, con la pista «Desliza para ver las tres velas».
+- **Velas en móvil:** una debajo de otra, con la foto a la izquierda y nombre, duración y precio a la derecha. Sin carrusel lateral: en Safari una tarjeta se montaba sobre otra (28-nov-2026).
 - **Portada en pantallas táctiles:** «toca la pantalla» en lugar de «pasa la mano».
 
 - **Pie:** enlace a Instagram (@misagradocorazon.app), también en el `sameAs` de schema.org.
