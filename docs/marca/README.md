@@ -16,3 +16,20 @@
 
    Hace falta un SVG simplificado (corazón, llama y cruz, sin textura ni rayos) para el icono de la app, el favicon y la notificación. La acuarela queda para la web, las redes y las piezas grandes.
 3. **Distintividad.** El Sagrado Corazón es una iconografía común, así que el logo tiene que distinguirse de las muchas imágenes parecidas, sobre todo si se registra la marca.
+
+## Versión plana (29-nov-2026)
+
+`logo-candidato-plano-2026-11-29.webp` (1254 × 1254 px): versión plana del candidato, hecha con el prompt A. Usa los colores del tema (`#8B0000` y `#C5A059`) sobre marfil. **Pendiente de decisión.**
+
+- **Mejora frente a la acuarela:** se reconoce mucho mejor en pequeño. A 48 y 32 px se ven el corazón, la banda dorada y la llama.
+- **A 16 px** (favicon) se lee solo como un corazón rojo, lo cual es aceptable para ese tamaño.
+
+### Ajustes pendientes antes del SVG final
+
+1. **Composición demasiado alta.** Entre la llama y la cruz hay un hueco, y el conjunto ocupa la mitad del cuadrado. En el icono de la app el corazón queda pequeño y la cruz casi no se ve a 32 px. La cruz debe salir de la llama, sin hueco, y el conjunto debe llenar el cuadrado con un margen de alrededor del 10 %.
+2. **La corona.** La banda dorada entrelazada se lee como una cinta o como el símbolo del infinito, no como espinas. Para no perder el significado: una banda trenzada con dos o tres espinas cortas y gruesas, o la banda en un marrón oscuro cálido en lugar de dorado.
+3. **Simetría.** El corazón debe ser simétrico respecto al eje vertical, con la punta centrada.
+4. **Entrega:** SVG limpio, en tres versiones:
+   - fondo marfil;
+   - fondo oscuro (`#1C0F0E`);
+   - una tinta, para el icono de notificación de Android, que es monocromo.
