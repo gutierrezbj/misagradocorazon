@@ -1,4 +1,4 @@
-// La vela en pantalla (SDD-05 US-31, aprobada el 28-nov-2026): la vela del fiel a pantalla completa
+// La vela en pantalla (SDD-05 US-36, aprobada el 28-nov-2026): la vela del fiel a pantalla completa
 // mientras ora, por ejemplo en la mesita de noche. La cera baja según lo que le queda de verdad.
 // - La intención está oculta (RGPD art. 9: otra persona puede ver la pantalla).
 // - La pantalla no se apaga mientras dura el temporizador que elige el fiel.

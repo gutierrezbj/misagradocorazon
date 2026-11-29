@@ -1,4 +1,4 @@
-// SDD-07, cliente: la vela en pantalla (US-31).
+// SDD-07, cliente: la vela en pantalla (US-36).
 // - La cera baja según lo que le queda a la vela.
 // - La pantalla se mantiene encendida durante el temporizador y se libera al acabar.
 // - La intención está oculta al entrar.

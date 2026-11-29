@@ -1,4 +1,4 @@
-// Mantiene la pantalla encendida mientras `active` (US-31). En el teléfono, expo-keep-awake.
+// Mantiene la pantalla encendida mientras `active` (US-36). En el teléfono, expo-keep-awake.
 import { useEffect } from "react";
 import { activateKeepAwakeAsync, deactivateKeepAwake } from "expo-keep-awake";
 

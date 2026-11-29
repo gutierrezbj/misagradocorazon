@@ -1,4 +1,4 @@
-// La vela en pantalla (SDD-05 US-31): cálculos puros, sin React, para poder probarlos solos.
+// La vela en pantalla (SDD-05 US-36): cálculos puros, sin React, para poder probarlos solos.
 
 /** Minutos que la pantalla se queda encendida. 1 h por defecto (aprobado el 28-nov-2026). */
 export const VIGIL_TIMERS = [30, 60, 480] as const;

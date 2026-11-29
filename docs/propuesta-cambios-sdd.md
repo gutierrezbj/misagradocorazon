@@ -156,7 +156,7 @@ Estado: **aprobado por el fundador el 23-nov-2026** ("a toda vela"). Decisiones 
 - apertura el 1-dic, con la novena;
 - beta abierta a cualquiera.
 
-**Notion:** US-27 a US-30 pasadas a SDD-05 el 27-nov-2026 (Épica 18 y Épica 2). **Pendiente:** el resto del cambio en SDD-04 (ADR-016 y beta gratis en ADR-003), SDD-07 y SDD-08. La edición desde la sesión de código quedó bloqueada por permisos el 23-nov-2026.
+**Notion:** US-27 a US-30 pasadas a SDD-05 el 27-nov-2026 (Épica 18 y Épica 2). El resto, **aplicado en Notion el 28-nov-2026**: SDD-04 (ajuste de ADR-003, modo beta gratis, y ADR-016, PWA), SDD-07 (tests y prueba manual de la beta) y SDD-08 (requisitos antes de abrir la beta y login en la web).
 
 **Por qué:** MSC pasa a ser el producto principal (Plan v4.2 de Mi Academia). Publicar en las tiendas lleva semanas: cuentas, revisión de Apple y, en Google, una prueba cerrada de 14 días con al menos 12 testers. Cobrar exige una sociedad que aún no está. La app ya funciona en navegador. Una beta web instalable (PWA) llega a los fieles en días y deja que Meta Ads lleve directo a la app, sin ficha de tienda.
 
@@ -247,12 +247,12 @@ Aprobado por el fundador el 23-nov-2026. Sustituye la restricción de SDD-02 "au
 3. Fecha de apertura: el 1-dic (empieza la novena), o antes en privado con un grupo pequeño.
 4. ¿La beta web es abierta a cualquiera desde el primer día, o con invitación?
 
-### Propuesta del 28-nov-2026: la vela en pantalla (US-31)
+### Propuesta del 28-nov-2026: la vela en pantalla (US-36)
 
-Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, sin el botón "Encender otra vela"** en la pantalla de vela consumida. Pendiente de pasar a Notion.
+Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, sin el botón "Encender otra vela"** en la pantalla de vela consumida. **Aplicada en Notion el 28-nov-2026** (SDD-05, Épica 4, y SDD-07). Se registró por error como US-31, número que ya usa «Rezamos contigo»: es **US-36**.
 
 - **Qué es:** el fiel enciende su vela y la deja a pantalla completa mientras ora, por ejemplo en la mesita de noche. La llama se mueve y la cera baja según el tiempo que le queda de verdad a la vela.
-- **SDD-05, US-31, en la Épica 3, Velas:** "Como fiel, quiero dejar mi vela encendida en la pantalla mientras rezo, para tenerla delante como en un altar". Criterios de aceptación:
+- **SDD-05, US-36, en la Épica 4, Vela virtual:** "Como fiel, quiero dejar mi vela encendida en la pantalla mientras rezo, para tenerla delante como en un altar". Criterios de aceptación:
   1. **Desde dónde se abre:**
      - en "Mis velas" del altar, al tocar una vela encendida;
      - y en la confirmación de la vela, con el botón "Dejarla en pantalla".
@@ -304,14 +304,50 @@ Idea del fundador del 28-nov-2026. **Aprobada por el fundador el 28-nov-2026, si
   - prueba en el navegador y en el teléfono.
 - **Encaje con el plan:** cabe antes del 1-dic. Si no, entra justo después sin bloquear la beta.
 
-### Decisiones del fundador (US-31, 28-nov-2026)
+### Decisiones del fundador (US-36, 28-nov-2026)
 
 1. Aprobada con:
    - la intención oculta por defecto;
    - el temporizador de 1 h por defecto, con 30 min y 8 h como alternativas;
    - el botón "Dejarla en pantalla".
 2. Sin "Encender otra vela" en la pantalla de vela consumida.
-3. Pendiente: pasarla a Notion (SDD-05 y SDD-07) junto con lo demás.
+3. Pasada a Notion el 28-nov-2026.
+
+### Propuesta del 29-nov-2026: «Encomienda un viaje» (US-37)
+
+Idea del fundador del 29-nov-2026. **Pendiente de aprobar**: sin ese visto bueno no se escribe código ni se toca Notion.
+
+- **Qué es:** antes de un viaje, el fiel o su familia piden a su círculo que rece por quien viaja mientras dura el trayecto. Al llegar, quien viaja pulsa "He llegado bien" y su círculo recibe el aviso con una oración de acción de gracias. Para los hijos, igual: la madre pide por el hijo que sale de viaje y el hijo, si quiere, avisa al llegar.
+- **Es una ampliación de «Rezamos contigo»** (Épica 17, US-31 a US-34). Necesita el círculo, es decir, los **grupos privados** de la fase 2. **Encaje: después del 10-feb-2027, junto con los grupos privados.** Campañas naturales: Semana Santa y verano.
+- **Descartado: la ubicación.** No se pide ni se guarda la ubicación de nadie:
+  - es otro producto (Buscar de Apple, Life360), que el fiel ya tiene gratis;
+  - ubicar a menores es de lo más sensible del RGPD, y la ubicación en segundo plano es causa típica de rechazo en las tiendas;
+  - una función para seguir a otra persona también sirve para controlar a una pareja.
+- **SDD-05, US-37, en la Épica 17:** "Como fiel, quiero encomendar un viaje a mi círculo para que recen por quien viaja y sepan que ha llegado bien". Criterios propuestos:
+  1. Es una petición de «Rezamos contigo» de tipo viaje. Dura lo que dura el trayecto, con un máximo de 3 días, y se comparte solo con un grupo privado o por enlace directo, **nunca en el muro público**.
+  2. **Sin datos del viaje:** ni destino, ni horario, ni medio de transporte. Basta "Por el viaje de mi hijo". Así un aviso a mucha gente no dice cuándo hay una casa vacía.
+  3. **"He llegado bien" solo lo pulsa quien viaja**, o quien pidió si el viajero no tiene la app. Nadie más puede marcarlo y nada lo marca solo.
+  4. Al pulsarlo, el círculo recibe un push con una oración breve de acción de gracias, sin el texto de la intención (como en US-33).
+  5. Si se acaba el tiempo sin el aviso, la petición se cierra en silencio, sin alarmas: la app no es un sistema de emergencias.
+  6. Como cualquier petición: se cierra antes de tiempo, se borra cuando se quiere, y con ella sus uniones.
+  7. Textos por i18n (ES/EN), con los tamaños mínimos.
+- **KPIs:**
+  - `travel_request_created`;
+  - `travel_arrived` (cuántos viajes acaban con el aviso);
+  - uniones por petición de viaje;
+  - registros que llegan desde el enlace de un viaje.
+- **SDD-07, pruebas:**
+  - que el viaje nunca sale en el muro público;
+  - que solo quien viaja, o quien pidió, puede marcar la llegada;
+  - que el aviso no lleva el texto de la intención;
+  - que la petición se cierra sola al acabar el tiempo sin avisar a nadie.
+- **Encaje con el flujo de compra:** si un día se ofrece una vela de viaje de pago, aplica Apple 3.2.2.iv igual que a cualquier vela.
+
+### Decisiones que necesito del fundador (US-37)
+
+1. Aprobar US-37 para después del 10-feb, junto con los grupos privados.
+2. Duración máxima de 3 días, o la que prefieras.
+3. Si quien pidió puede marcar la llegada cuando el viajero no tiene la app.
 
 ---
 
