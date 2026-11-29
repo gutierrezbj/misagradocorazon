@@ -33,3 +33,14 @@
    - fondo marfil;
    - fondo oscuro (`#1C0F0E`);
    - una tinta, para el icono de notificación de Android, que es monocromo.
+
+## Portada de Facebook candidata (29-nov-2026)
+
+`portada-facebook-candidata-2026-11-29.webp` (2000 × 760 px, proporción 2,63:1, la de la portada en escritorio): el corazón en acuarela, el nombre y la frase «Enciende una luz por quien quieres». **Pendiente de decisión.**
+
+- **Recorte en el móvil (640 × 360):** Facebook recorta los lados.
+  - La frase queda pegada al borde izquierdo y las velas de la derecha desaparecen.
+  - Hay que centrar más el conjunto: texto y corazón dentro del 60 % central del ancho.
+- **Foto de perfil:** en las páginas de Facebook tapa parte de la esquina inferior izquierda. Hay que comprobarlo con la vista previa de Facebook antes de publicar.
+- **Tipografía:** el título no parece Playfair Display, la tipografía de títulos de la marca. Conviene usarla para que coincida con la app y la web.
+- **Frase:** «Enciende una luz por quien quieres» no es el lema que figura en Notion («La comunidad de fe que enciende el mundo»). Hay que elegir uno y usarlo igual en todas partes.
